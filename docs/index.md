@@ -562,7 +562,7 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
 -->
 ***
-## Du 25/11
+## Du 19/11
 
 === "CONTENU DE SÉANCE"
     
