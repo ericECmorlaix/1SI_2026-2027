@@ -532,27 +532,46 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
        
 === "TRAVAIL À FAIRE"
 
-    - **Se préparer** pour une ==évaluation sur les fonctions logiques== en faisant les exercices d'entrainement :
-        - [Ex1- Lecture d'un logigramme européen](./CI/Ex1-Lecture_d_un_logigramme_europeen.pdf){target=_blank} ;
-        - [Ex2- Lecture d'une table de vérité](./CI/Ex2-Lecture_table_de_verite.pdf){target=_blank} ;
-        - [Ex3- Construire un logigramme hétérogène américain.pdf](./CI/Ex3-Construire_un_logigramme_heterogene_americain.pdf){target=_blank} ;
-        - [Ex4- Construire une table de vérité](./CI/Ex4-Construire_une_table_de_verite.pdf){target=_blank} ; 
 
-    - **Faire** les exercices du [DM fonctions logiques](./CI/ChaineInformation-Exercices_DM.pdf){target="_blank"}  ;
 
+
+- Correction de l'evaluation sur la programmation en Python d'IOT - QuickPi - [Execubot](https://www.execubot.fr/game?levels=36+11+33+67+28+68+61+7+75+4){target="_blank"} ;
+
+- Correction de l'evaluation n°2 sur l'énergétique => **Refaire** les dernières question de l'exercice du [SUNSEARIDER](https://drive.google.com/file/d/11DvcejD6VCThwMBjk6GuaUQ-nUr2EHBi/view){target=_blank} et **remettre** votre travail au format numérique (`.pdf`, `.md` ou `.ipynb`) ou papier pour le 28/11 ;
+
+
+
+
+***
+
+
+
+
+    
+    
+=== "TRAVAIL À FAIRE"
+
+    - Se préparer pour une évaluation sur la programmation en Python d'IOT ([**QuickPi**](https://amazon.quick-pi.org/){target="_blank"}) et une nouvelle évaluation sur les énergies, rendement et principales puissances ([**NEWECLIGNE**](https://sites.google.com/view/newecligne/%C3%A9nerg%C3%A9tique){target=_blank}) les 18 et 20/11 ;
+
+
+
+    - Auto-correction de l'évaluation sur les énergies, rendement et principales puissances ;
+
+;
+
+
+-->
 ***
 ## Du 25/11
 
 === "CONTENU DE SÉANCE"
-
-    - Correction de l'evaluation sur la programmation en Python d'IOT - QuickPi - [Execubot](https://www.execubot.fr/game?levels=36+11+33+67+28+68+61+7+75+4){target="_blank"} ;
-
-    - Correction de l'evaluation n°2 sur l'énergétique => **Refaire** les dernières question de l'exercice du [SUNSEARIDER](https://drive.google.com/file/d/11DvcejD6VCThwMBjk6GuaUQ-nUr2EHBi/view){target=_blank} et **remettre** votre travail au format numérique (`.pdf`, `.md` ou `.ipynb`) ou papier pour le 28/11 ;
-
+    
     - Synthèse de la [Logique de la chaine d'information](https://nbviewer.org/urls/ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Suite.ipynb){target="_blank"} ->==**Décrire** la logique d'un Va & Vient...== 
     [Capytale n° a668-4632567](https://capytale2.ac-paris.fr/web/c/a668-4632567){target=_blank .md-button .md-button--primary } 
     [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Suite.ipynb){ .md-button .md-button--primary } ;
 
+    - **Faire** générer via [Compar:IA](https://arene.comparia.beta.gouv.fr/) une page HTML5 simulant le fonctionnement d'un Va & Vient, la **publier** sur GitHub Pages et l'**intégrer** dans votre notebook de la [Logique de la chaine d'information sur Capytale n° a668-4632567](https://capytale2.ac-paris.fr/web/c/a668-4632567){target=_blank} ;
+    
     - TP d'application à la [logique de commande d'un lève-vitre](https://nbviewer.org/urls/ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){target="_blank"} 
     [Capytale n° bc8a-4825490](https://capytale2.ac-paris.fr/web/c/bc8a-4825490){target=_blank .md-button .md-button--primary } 
     [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){ .md-button .md-button--primary } ;
@@ -567,44 +586,6 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
         - [Ex4- Construire une table de vérité](./CI/Ex4-Construire_une_table_de_verite.pdf){target=_blank} ; 
 
     - **Faire** les exercices du [DM fonctions logiques](./CI/ChaineInformation-Exercices_DM.pdf){target="_blank"}  ;
-
-***
-## Le 21/11
-
-=== "CONTENU DE SÉANCE"
-
-    - Poursuite de la [Logique de la chaine d'information](https://nbviewer.org/urls/ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Initial.ipynb){target="_blank"} ->==**Décrire** la logique d'un Va & Vient...== 
-    [Capytale n° a668-4632567](https://capytale2.ac-paris.fr/web/c/a668-4632567){target=_blank .md-button .md-button--primary } 
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Initial.ipynb){ .md-button .md-button--primary } ;
-       
-=== "TRAVAIL À FAIRE"
-
-    - Se préparer pour une ==évaluation sur les fonctions logiques== en faisant les exercices d'entrainement :
-        - [Ex1- Lecture d'un logigramme européen](./CI/Ex1-Lecture_d_un_logigramme_europeen.pdf){target=_blank} ;
-        - [Ex2- Lecture d'une table de vérité](./CI/Ex2-Lecture_table_de_verite.pdf){target=_blank} ;
-        - [Ex3- Construire un logigramme hétérogène américain.pdf](./CI/Ex3-Construire_un_logigramme_heterogene_americain.pdf){target=_blank} ;
-        - [Ex4- Construire une table de vérité](./CI/Ex4-Construire_une_table_de_verite.pdf){target=_blank} ; 
-***
-
-
-
-    
-    
-=== "TRAVAIL À FAIRE"
-
-    - Se préparer pour une évaluation sur la programmation en Python d'IOT ([**QuickPi**](https://amazon.quick-pi.org/){target="_blank"}) et une nouvelle évaluation sur les énergies, rendement et principales puissances ([**NEWECLIGNE**](https://sites.google.com/view/newecligne/%C3%A9nerg%C3%A9tique){target=_blank}) les 18 et 20/11 ;
-
-***
-## Le 4/11
-
-=== "CONTENU DE SÉANCE"
-
-    - Auto-correction de l'évaluation sur les énergies, rendement et principales puissances ;
-
-;
-
-
--->
 ***
 ## Du 12/11
 
