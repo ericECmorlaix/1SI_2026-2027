@@ -561,7 +561,37 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
 
 -->
+## Du 03/12
+
+=== "CONTENU DE SÉANCE"
+    
+    - **Finaliser** les activités de [programmation des portes logiques de base sur une carte BBC micro:bit - Capytale n° `96d9-4637151`](https://capytale2.ac-paris.fr/web/c/96d9-4637151){target="_blank"} et de [simulation de logigrammes - Capytale n° `513c-4629553`](https://capytale2.ac-paris.fr/web/c/513c-4629553){target="_blank"} ; 
+    
+    - TP d'application à la [logique de commande d'un lève-vitre](https://nbviewer.org/urls/ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){target="_blank"} 
+    [Capytale n° bc8a-4825490](https://capytale2.ac-paris.fr/web/c/bc8a-4825490){target=_blank .md-button .md-button--primary } 
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){ .md-button .md-button--primary } ;
+
+       
+=== "TRAVAIL À FAIRE"
+
+    - **Se préparer** pour une ==évaluation sur les fonctions logiques== en faisant les exercices d'entrainement :
+        - [Ex1- Lecture d'un logigramme européen](./CI/Ex1-Lecture_d_un_logigramme_europeen.pdf){target=_blank} ;
+        - [Ex2- Lecture d'une table de vérité](./CI/Ex2-Lecture_table_de_verite.pdf){target=_blank} ;
+        - [Ex3- Construire un logigramme hétérogène américain.pdf](./CI/Ex3-Construire_un_logigramme_heterogene_americain.pdf){target=_blank} ;
+        - [Ex4- Construire une table de vérité](./CI/Ex4-Construire_une_table_de_verite.pdf){target=_blank} ; 
+
+    - **Rendre** les exercices du [DM fonctions logiques](./CI/ChaineInformation-Exercices_DM.pdf){target="_blank"}  ;
+    
+    - **Réviser** pour une évaluation sur les fonctions logiques et sur la programmation en Python d'IOT ([**QuickPi**](https://amazon.quick-pi.org/){target="_blank"}) ;
+
 ***
+
+=== "TRAVAIL À FAIRE"
+    
+    
+    - **Rendre** les exercices du [DM fonctions logiques](./CI/ChaineInformation-Exercices_DM.pdf){target="_blank"}  ;
+
+
 ## Du 19/11
 
 === "CONTENU DE SÉANCE"
