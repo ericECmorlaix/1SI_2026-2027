@@ -313,24 +313,6 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
     - Correction de l'évaluation sur les lois électriques et la programmation en Python des objets connectés ;
 
-***
-
-
-=== "TRAVAIL À FAIRE"
-
-    - Complément, exemples de réalisations de fonctions logiques avec des transistors, **reconnaitre** les fonctions simulées :
-
-        - <https://tinyurl.com/y6ca4dwn>{target="_blank"} ;
-        - <https://tinyurl.com/y62j9dxj>{target="_blank"} ;
-        - <https://tinyurl.com/y4pmexnc>{target="_blank"} ;
-        - <https://tinyurl.com/yya89b6n>{target="_blank"} ;
-        - <https://tinyurl.com/y56od8rh>{target="_blank"}...  
-        > Ces circuits utilisent des transistors bipolaires inventés en 1948.
-        > [Aujourd'hui le transistor MOS constitue, par sa simplicité de fabrication et ses performances, l'élément de base des circuits intégrés](https://openclassrooms.com/fr/courses/5439146-faites-vos-premiers-pas-dans-le-monde-de-l-electronique-numerique/5693601-implementez-une-porte-logique-a-base-de-transistors-mos)...
-    
-    - **Rendre** les travaux du TP d'application à la [logique de commande d'un lève-vitre](https://nbviewer.org/urls/ericecmorlaix.github.io/1SI_2026-2027/CI/docs/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){target="_blank"} 
-    [Capytale n° bc8a-4825490](https://capytale2.ac-paris.fr/web/c/bc8a-4825490){target=_blank .md-button .md-button--primary } 
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){ .md-button .md-button--primary } ;
 
 ## Du 22/05
 
@@ -472,13 +454,6 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
     - **Décrire** sur [Capytale n° 8cd5-5957185](https://capytale2.ac-paris.fr/web/c/8cd5-5957185){target=_blank .md-button .md-button--primary } vos projets envisagés pour une présentation aux portes ouvertes des 13 et 14 mars prochain ;
 
-    - **Progresser** en programmation des objets connectés avec la carte [**QuickPi**](https://quick-pi.org/){target="_blank"} à partir de la plateforme [**Castor Informatique France-IOI**](https://concours.castor-informatique.fr/){target="_blank"}​ en utilisant le code `vaysp7ja` fourni​​​ pour débuter le **Parcours_2** ;
-
-=== "TRAVAIL À FAIRE"
-
-    - **Compléter** progressivement le notebook [Quick_Pi-Objets_connectes-Parcours_2.ipynb](https://nbviewer.org/urls/ericecmorlaix.github.io/adn-Tutoriel_lab_si/IOT/QuickPi/Quick_Pi-Objets_connectes-Parcours_2.ipynb){target=_blank} 
-        [Capytale n° 4ba8-4360814](https://capytale2.ac-paris.fr/web/c/4ba8-4360814){target=_blank .md-button .md-button--primary } 
-        [:fontawesome-solid-download:](https://ericecmorlaix.github.io/adn-Tutoriel_lab_si/IOT/QuickPi/Quick_Pi-Objets_connectes-Parcours_2.ipynb){ .md-button .md-button--primary} ;
 
 ***
 ## Du 06/01
@@ -489,48 +464,14 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
     - [mini-projet "Modeliser_ma_rue"](Modeliser_ma_rue/) : rétrospective du sprint 0, initiation du sprint 1 ;
        
-=== "TRAVAIL À FAIRE"
-    
-    - [mini-projet "Modeliser_ma_rue"](Modeliser_ma_rue/) : réalisation du sprint 1 ;
 
-***
-## Les 11 et 12/12
-
-=== "CONTENU DE SÉANCE"
-
-    - Correction des exercices d'entrainement :
-        - [Ex1- Lecture d'un logigramme européen](./CI/Ex1-Lecture_d_un_logigramme_europeen.pdf){target=_blank} ;
-        - [Ex2- Lecture d'une table de vérité](./CI/Ex2-Lecture_table_de_verite.pdf){target=_blank} ;
-        - [Ex3- Construire un logigramme hétérogène américain.pdf](./CI/Ex3-Construire_un_logigramme_heterogene_americain.pdf){target=_blank} ;
-        - [Ex4- Construire une table de vérité](./CI/Ex4-Construire_une_table_de_verite.pdf){target=_blank} ;
-
-    - **Poursuivre** le TP d'application à la [logique de commande d'un lève-vitre](https://nbviewer.org/urls/ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){target="_blank"} 
-    [Capytale n° bc8a-4825490](https://capytale2.ac-paris.fr/web/c/bc8a-4825490){target=_blank .md-button .md-button--primary } 
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){ .md-button .md-button--primary } ;
 
     - Synthèse de la prise en main du logiciel [OnShape](https://ericecmorlaix.github.io/adn-Tutoriel_lab_si/3D/Onshape/){target="_blank"} ;
 
     - Sprint_0 du [mini-projet "Modeliser_ma_rue"](Modeliser_ma_rue/) ;
        
-=== "TRAVAIL À FAIRE"
-    
-    - **Réviser** pour une ==évaluation sur les fonctions logiques== ;
-    - **Rendre** les exercices du [DM fonctions logiques](./CI/ChaineInformation-Exercices_DM.pdf){target="_blank"}  ;
 
-***
 
-## Du 02/12
-
-=== "CONTENU DE SÉANCE"
-
-    - **Prendre** en main le logiciel [OnShape](https://ericecmorlaix.github.io/adn-Tutoriel_lab_si/3D/Onshape/){target="_blank"}
-
-    - **Poursuivre** le TP d'application à la [logique de commande d'un lève-vitre](https://nbviewer.org/urls/ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){target="_blank"} 
-    [Capytale n° bc8a-4825490](https://capytale2.ac-paris.fr/web/c/bc8a-4825490){target=_blank .md-button .md-button--primary } 
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){ .md-button .md-button--primary } ;
-
-       
-=== "TRAVAIL À FAIRE"
 
 
 
@@ -551,7 +492,8 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
     
 === "TRAVAIL À FAIRE"
 
-    - Se préparer pour une évaluation sur la programmation en Python d'IOT ([**QuickPi**](https://amazon.quick-pi.org/){target="_blank"}) et une nouvelle évaluation sur les énergies, rendement et principales puissances ([**NEWECLIGNE**](https://sites.google.com/view/newecligne/%C3%A9nerg%C3%A9tique){target=_blank}) les 18 et 20/11 ;
+    - Se préparer pour une évaluation sur la programmation en Python d'IOT ([**QuickPi**](https://amazon.quick-pi.org/){target="_blank"}) 
+    - et une nouvelle évaluation sur les énergies, rendement et principales puissances ([**NEWECLIGNE**](https://sites.google.com/view/newecligne/%C3%A9nerg%C3%A9tique){target=_blank}) les 18 et 20/11 ;
 
 
 
@@ -561,6 +503,47 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
 
 -->
+***
+## Du 11/12
+
+=== "CONTENU DE SÉANCE"
+    
+    - **Prendre** en main le logiciel [OnShape](https://ericecmorlaix.github.io/adn-Tutoriel_lab_si/3D/Onshape/){target="_blank"} afin de réaliser le [**sprint 0** du mini-projet "Modéliser ma rue"](./Projets/Modeliser_ma_rue.md#sprint-0-prise-en-main-du-workflow){target="_blank"} ;
+    - **Progresser** en programmation des objets connectés avec la carte [**QuickPi**](https://quick-pi.org/){target="_blank"} à partir de la plateforme [**Castor Informatique France-IOI**](https://concours.castor-informatique.fr/){target="_blank"}​ en utilisant le code `iky79mr8` fourni​​​ pour débuter le **Parcours_2** ;
+  
+       
+=== "TRAVAIL À FAIRE"
+
+    - **Compléter** progressivement le notebook [Quick_Pi-Objets_connectes-Parcours_2.ipynb](https://nbviewer.org/urls/ericecmorlaix.github.io/adn-Tutoriel_lab_si/IOT/QuickPi/Quick_Pi-Objets_connectes-Parcours_2.ipynb){target=_blank} 
+    [Capytale n° 4ba8-4360814](https://capytale2.ac-paris.fr/web/c/4ba8-4360814){target=_blank .md-button .md-button--primary } 
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/adn-Tutoriel_lab_si/IOT/QuickPi/Quick_Pi-Objets_connectes-Parcours_2.ipynb){ .md-button .md-button--primary} ;
+
+    - **Se préparer** pour une ==évaluation sur les fonctions logiques== en finissant les exercices d'entrainement :
+        - [Ex1- Lecture d'un logigramme européen](./CI/Ex1-Lecture_d_un_logigramme_europeen.pdf){target=_blank} ;
+        - [Ex2- Lecture d'une table de vérité](./CI/Ex2-Lecture_table_de_verite.pdf){target=_blank} ;
+        - [Ex3- Construire un logigramme hétérogène américain.pdf](./CI/Ex3-Construire_un_logigramme_heterogene_americain.pdf){target=_blank} ;
+        - [Ex4- Construire une table de vérité](./CI/Ex4-Construire_une_table_de_verite.pdf){target=_blank} ; 
+
+    - **Rendre** les exercices du [DM fonctions logiques](./CI/ChaineInformation-Exercices_DM.pdf){target="_blank"}  ;
+    
+    - **Réviser** pour une évaluation sur les fonctions logiques  ;
+
+    - Complément, exemples de réalisations de fonctions logiques avec des transistors, **reconnaitre** les fonctions simulées :
+
+        - <https://tinyurl.com/y6ca4dwn>{target="_blank"} ;
+        - <https://tinyurl.com/y62j9dxj>{target="_blank"} ;
+        - <https://tinyurl.com/y4pmexnc>{target="_blank"} ;
+        - <https://tinyurl.com/yya89b6n>{target="_blank"} ;
+        - <https://tinyurl.com/y56od8rh>{target="_blank"}...  
+        > Ces circuits utilisent des transistors bipolaires inventés en 1948.
+        > [Aujourd'hui le transistor MOS constitue, par sa simplicité de fabrication et ses performances, l'élément de base des circuits intégrés](https://openclassrooms.com/fr/courses/5439146-faites-vos-premiers-pas-dans-le-monde-de-l-electronique-numerique/5693601-implementez-une-porte-logique-a-base-de-transistors-mos)...
+    
+    - **Rendre** les travaux des activités de [programmation des portes logiques de base sur une carte BBC micro:bit - Capytale n° `96d9-4637151`](https://capytale2.ac-paris.fr/web/c/96d9-4637151){target="_blank"} et de [simulation de logigrammes - Capytale n° `513c-4629553`](https://capytale2.ac-paris.fr/web/c/513c-4629553){target="_blank"} ; 
+    ainsi que du TP d'application à la [logique de commande d'un lève-vitre](https://nbviewer.org/urls/ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){target="_blank"} 
+    [Capytale n° bc8a-4825490](https://capytale2.ac-paris.fr/web/c/bc8a-4825490){target=_blank .md-button .md-button--primary } 
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1SI_2026-2027/CI/Fonctions_Logiques-Leve_Vitre_Electrique.ipynb){ .md-button .md-button--primary } ;
+
+***
 ## Du 03/12
 
 === "CONTENU DE SÉANCE"
