@@ -508,7 +508,7 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
 === "CONTENU DE SÉANCE"
     
-    - **Prendre** en main le logiciel [OnShape](https://ericecmorlaix.github.io/adn-Tutoriel_lab_si/3D/Onshape/){target="_blank"} afin de réaliser le [**sprint 0** du mini-projet "Modéliser ma rue"](./Projets/Modeliser_ma_rue.md#sprint-0-prise-en-main-du-workflow){target="_blank"} ;
+    - **Prendre** en main le logiciel [OnShape](https://ericecmorlaix.github.io/adn-Tutoriel_lab_si/3D/Onshape/){target="_blank"} afin de réaliser le [**sprint 0** du mini-projet "Modéliser ma rue"](./Modeliser_ma_rue.md#sprint-0-prise-en-main-du-workflow){target="_blank"} ;
     - **Progresser** en programmation des objets connectés avec la carte [**QuickPi**](https://quick-pi.org/){target="_blank"} à partir de la plateforme [**Castor Informatique France-IOI**](https://concours.castor-informatique.fr/){target="_blank"}​ en utilisant le code `iky79mr8` fourni​​​ pour débuter le **Parcours_2** ;
   
        
